@@ -1,0 +1,4 @@
+a = 17
+b = 5
+print("Floor division:", a // b)
+print("Modulus:", a % b)
